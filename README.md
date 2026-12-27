@@ -15,6 +15,7 @@ HTML / CSS / JavaScript のみで作られた静的サイトで、GitHub Pages �
 | ポップレーサー | レース | ハイスコア(高いほど良い) |
 | スカイ・アスレチック (3D) | アドベンチャー | 最速タイム(少ないほど良い) |
 | ストームドロップ (3D) | シューティング | 最高順位(小さいほど良い) |
+| サッカー観戦スタジアム (3D) | スポーツ | 1試合の最多ゴール(多いほど良い) |
 
 ## ファイル構成
 
@@ -39,7 +40,10 @@ gamepark/
 │       ├── pop-racer.js    … ポップレーサー
 │       └── sky-athletic.js … スカイ・アスレチック (3D)
 │   ├── games/storm-drop.js … ストームドロップを iframe で読み込む部品
-│   └── vendor/three.min.js … Three.js r128 (MIT, 3Dゲームを開いたときだけ読み込み)
+│   ├── games/soccer-stadium.js … サッカー観戦スタジアムを iframe で読み込む部品
+│   ├── vendor/three.min.js … Three.js r128 (MIT, 3Dゲームを開いたときだけ読み込み)
+│   └── vendor/three-r160.min.js … Three.js r160 (MIT, サッカー観戦スタジアム用)
+├── games/soccer-stadium/index.html … サッカー観戦スタジアム本体 (単体でも遊べるページ)
 ├── games/storm-drop/index.html … ストームドロップ本体 (単体でも遊べるページ)
 └── assets/images/          … オリジナルSVG素材(サムネイル・favicon)
 ```

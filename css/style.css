@@ -136,7 +136,7 @@ main:focus { outline: none; }
 
 /* ---------- view ---------- */
 main { min-height: 70vh; padding: 36px 0 80px; }
-#view.enter { animation: rise .45s cubic-bezier(.2, .9, .3, 1.2) both; }
+#view.enter { animation: rise .45s cubic-bezier(.2, .9, .3, 1.2) backwards; } /* 終了後に transform を残すと、iPhone の全画面 (position: fixed) がずれる */
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 
 .section { margin-top: 64px; scroll-margin-top: calc(var(--header-h) + 24px); min-width: 0; }
@@ -567,6 +567,7 @@ html.fs-lock, html.fs-lock body { overflow: hidden; }
 .stage-shell.is-immersive.is-fullscreen .stage { padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #0d1240; }
 .stage-shell.is-immersive.is-fullscreen .sd-frame { flex: 1; aspect-ratio: auto; border: 0; border-radius: 0; box-shadow: none; }
 .stage-shell.is-immersive.is-fullscreen .sd-poster { margin: auto; padding: 16px; }
+.stage-shell.is-immersive.is-fullscreen .stage-bar:has(+ .has-own-fs) { display: none; }
 @media (max-width: 560px) {
   .sd-poster { grid-template-columns: minmax(0, 1fr); }
   .sd-poster-body { align-items: stretch; text-align: center; }
